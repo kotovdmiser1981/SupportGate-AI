@@ -1,4 +1,4 @@
-# incoming_lids
+# SupportGate-AI
 
 Telegram-бот для первичной обработки входящих заявок в техподдержку.
 
@@ -22,7 +22,7 @@ Telegram-бот для первичной обработки входящих з
 ## Структура проекта
 
 ```text
-incoming_lids/
+SupportGate-AI/
 ├── bot/
 │   ├── handlers/
 │   │   ├── __init__.py
@@ -85,7 +85,7 @@ LOG_LEVEL=INFO
 ## Запуск
 
 ```powershell
-cd C:\Users\daniil\Desktop\prompt_cases\incoming_lids
+cd C:\Users\daniil\Desktop\prompt_cases\SupportGate-AI
 python -m venv .venv
 .venv\Scripts\activate
 pip install -r requirements.txt
