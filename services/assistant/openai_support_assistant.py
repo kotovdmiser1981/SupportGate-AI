@@ -221,7 +221,7 @@ class OpenAISupportAssistant:
         telegram_first_name: str | None,
     ) -> str:
         if not conversation_history and is_new_session and not extracted.name and not merged_ticket.name:
-            return "Здравствуйте! Я помогу вам с обращением в техподдержку. Как вас зовут?"
+            return "Здравствуйте! Я помогу Вам с обращением в техподдержку. Как Вас зовут?"
 
         if not merged_ticket.name:
             return "Подскажите, как к вам обращаться?"
